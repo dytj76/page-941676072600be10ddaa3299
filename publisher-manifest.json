@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e5d15c825bd1df159d988db7",
+  "owner": "dytj76",
+  "repo": "page-941676072600be10ddaa3299",
+  "title": "速度云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "941676072600be10ddaa3299",
+      "a": "速度云",
+      "b": "机场官网线路发布页",
+      "entity": "速度云",
+      "brand": "速度云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f6c55406bdec920309ca03f3e78e507891db412d08daeec65b13d4b9985b2782",
+      "content": {
+        "primary_entity": "速度云",
+        "keyword1": "速度云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，分别覆盖每月 100GB、300GB 与 1000GB 流量，可同时在线 3 台、5 台与 20 台设备。旗舰版包含 IPLC 专线游戏加速优化与全节点原生流媒体解锁；团队版支持企业定制路由与专属客户经理服务。选择速度云时，先按设备数量与月流量估算，再对照节点类型与订阅周期，按需选月付或年付。",
+          "AI_HERO_SUBTITLE": "三档套餐按需选",
+          "AI_HERO_INTRO": "速度云为跨境访问场景提供多档海外加速订阅，按设备数量、月流量和节点类型区分。基础版适合轻度使用，旗舰版适合多设备与流媒体、游戏加速，团队版面向多人协作。选择时先确认常用设备台数与月流量需求，再对照节点线路与计费周期，决定月付或年付。",
+          "AI_VISUAL_TITLE": "速度云套餐速览",
+          "AI_HIGHLIGHT_1": "100GB 起，按需选月流量",
+          "AI_HIGHLIGHT_2": "3 至 20 台设备可同时在线",
+          "AI_HIGHLIGHT_3": "IPLC 专线支持游戏加速",
+          "AI_FEATURES_TITLE": "速度云特点",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度了解速度云。",
+          "AI_FEATURE_TITLE_1": "套餐按流量分档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按使用量选择。",
+          "AI_FEATURE_TITLE_2": "设备数量对应档位",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，多设备可选更高档位。",
+          "AI_FEATURE_TITLE_3": "月付年付灵活",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850，长期使用更省。",
+          "AI_CLIENTS_TITLE": "客户端设备选择",
+          "AI_CLIENTS_INTRO": "按设备类型选择对应客户端，并参照订阅配置完成导入。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数和线路类型上有差异，按实际需求对比选择。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "选择服务、确认适配要求、按客户端文档配置订阅。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备台数和月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备系统与客户端版本，核对订阅支持的在线设备数量。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所用客户端的文档导入订阅，完成后按需切换节点线路。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "速度云套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备，适合轻度使用；旗舰版每月 300GB、5 台设备，含 IPLC 专线与流媒体解锁；团队版每月 1000GB、20 台设备，适合多人协作。",
+          "AI_FAQ_QUESTION_2": "订阅可以在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "各档在线设备数不同：基础版 3 台，旗舰版 5 台，团队版 20 台。超过对应数量时需要升级套餐或减少同时在线设备。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。按年付费相当于十个月价格，长期使用更划算。",
+          "AI_FAQ_QUESTION_4": "速度云支持哪些客户端？",
+          "AI_FAQ_ANSWER_4": "可按设备类型选择对应客户端，常见平台均有可用的订阅导入方式。具体兼容情况以所用客户端版本和订阅配置为准，按客户端文档操作即可。",
+          "AI_FAQ_QUESTION_5": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "购买后获取订阅信息，打开所用客户端选择导入订阅或粘贴订阅地址，保存后更新节点列表，即可按需切换线路使用。",
+          "AI_CLOSING_TITLE": "按需选择速度云套餐",
+          "AI_CLOSING_TEXT": "先确认设备台数与月流量，再对照三档套餐选定月付或年付。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "schrf.cn",
+    "host": "schrf.cn"
+  },
+  "file_hashes": {
+    "index.html": "76bab3000b40e757766525273d3a9b3c7867eb660c2c3af794ecebf71855c56b",
+    "sitemap.xml": "2cfe048f1af1cbadce8d22a35bc07ec26393918381943ca3583601480b5fc33f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "163a46c9fa12bb474fa8e330fc21aa5e9c18ea922a5aeb45e94473c34516e950",
+    "robots.txt": "a284880e00c33eae6f7202be34861c316a47662c74fa63a7fe2d96d8ebc2125b",
+    "dbc0e59fd90297db6b67c06c16ac34f2.txt": "6adeab1a54a39791b8df6829f69b30884e024098e8b8cae7cfb5a81bcfc00a2d"
+  },
+  "revision": "4073d4fa2b6cb86d6a2b052e66bc4f70928968f78b74b551dbc2e273a1b363cf"
+}
